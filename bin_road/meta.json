@@ -1,0 +1,446 @@
+{
+ "ambient_dyno_drive_basic_long": {
+  "description": "basic drive activities (e.g., drive; accelerate; decelerate; reverse; ect.)",
+  "elapsed_sec": 1250.943529,
+  "on_dyno": true
+ },
+ "ambient_dyno_drive_basic_short": {
+  "description": "basic drive activities (e.g., drive; accelerate; decelerate; reverse; ect.)",
+  "elapsed_sec": 444.75061,
+  "on_dyno": true
+ },
+ "ambient_dyno_drive_benign_anomaly": {
+  "description": "driving while trying to cause benign anomalies (e.g., unbuckle seatbelt/open door while driving, etc.); idle; accelerate/decelerate/coast. (Note: brief gap w no CAN data at ~150s)",
+  "elapsed_sec": 456.455964,
+  "on_dyno": true
+ },
+ "ambient_dyno_drive_extended_long": {
+  "description": "basic driving activities (e.g., reverse; drive; accel; brake; ect.) and more complex/one-off activities (e.g., key lock/unlock; door open/close; cruise control; infotainment/steering wheel button presses; turn signals; lights; ect.)",
+  "elapsed_sec": 657.876345,
+  "on_dyno": true
+ },
+ "ambient_dyno_drive_extended_short": {
+  "description": "basic driving activities (e.g., reverse; drive; accel; brake; ect.) and more complex/one-off activities (e.g., key lock/unlock; door open/close; cruise control; infotainment/steering wheel button presses; turn signals; lights; ect.)",
+  "elapsed_sec": 359.809907,
+  "on_dyno": true
+ },
+ "ambient_dyno_drive_radio_infotainment": {
+  "description": "playing with radio and infotainment unit while idling and driving",
+  "elapsed_sec": 390.45563,
+  "on_dyno": true
+ },
+ "ambient_dyno_drive_winter": {
+  "description": "driving and accelerating in colder conditions (Note: this is the only ambient capture that was during a colder month)",
+  "elapsed_sec": 47.730522,
+  "on_dyno": true
+ },
+ "ambient_dyno_exercise_all_bits": {
+  "description": "trying to exercise full range of all signals (e.g., very fast acceleration/deceleration, push all buttons, etc.)",
+  "elapsed_sec": 2172.804312,
+  "on_dyno": true
+ },
+ "ambient_dyno_idle_radio_infotainment": {
+  "description": "playing with radio and infotainment unit during while idling",
+  "elapsed_sec": 660.784025,
+  "on_dyno": true
+ },
+ "ambient_dyno_reverse": {
+  "description": "basic reverse activities (e.g., in reverse: accelerate; decelerate; coast; ect.)",
+  "elapsed_sec": 51.434144,
+  "on_dyno": true
+ },
+ "ambient_highway_street_driving_diagnostics": {
+  "description": "drive in parking lots, city streets and highways. (Note: original capture had diagnostic queries/responses, but these were removed in obfuscation)",
+  "elapsed_sec": 469.941703,
+  "on_dyno": false
+ },
+ "ambient_highway_street_driving_long": {
+  "description": "drive in parking lots, city streets and highways.",
+  "elapsed_sec": 3764.317591,
+  "on_dyno": false
+ },
+ "accelerator_attack_drive_1": {
+  "description": "start from park; drive; car accelerates until reaches a fixed speed regardless of whether driver presses gas pedal; coast; driver presses on brake and car decelerates to stop; park",
+  "elapsed_sec": 86.46291,
+  "injection_data_str": null,
+  "injection_id": null,
+  "injection_interval": null,
+  "modified": false,
+  "on_dyno": true
+ },
+ "accelerator_attack_drive_2": {
+  "description": "start from park; drive; car accelerates until reaches a fixed speed regardless of whether driver presses gas pedal; coast; driver presses on brake and car decelerates to stop; park",
+  "elapsed_sec": 72.868275,
+  "injection_data_str": null,
+  "injection_id": null,
+  "injection_interval": null,
+  "modified": false,
+  "on_dyno": true
+ },
+ "accelerator_attack_reverse_1": {
+  "description": "start from park; reverse; car accelerates until reaches a fixed speed regardless of whether driver presses gas pedal; coast; driver presses on brake and car decelerates to stop; park",
+  "elapsed_sec": 86.13449,
+  "injection_data_str": null,
+  "injection_id": null,
+  "injection_interval": null,
+  "modified": false,
+  "on_dyno": true
+ },
+ "accelerator_attack_reverse_2": {
+  "description": "start from park; reverse; car accelerates until reaches a fixed speed regardless of whether driver presses gas pedal; coast; driver presses on brake and car decelerates; driver takes foot off brake and car accelerates; driver presses on brake and car decelerates to stop; park",
+  "elapsed_sec": 105.438372,
+  "injection_data_str": null,
+  "injection_id": null,
+  "injection_interval": null,
+  "modified": false,
+  "on_dyno": true
+ },
+ "correlated_signal_attack_1": {
+  "description": "start from driving; accelerate; start injecting; car rolls to stop; stop injecting; accelerate",
+  "elapsed_sec": 33.101852,
+  "injection_data_str": "595945450000FFFF",
+  "injection_id": "0x6e0",
+  "injection_interval": [
+   9.191851,
+   30.050109
+  ],
+  "modified": false,
+  "on_dyno": true
+ },
+ "correlated_signal_attack_1_masquerade": {
+  "description": "start from driving; accelerate; start injecting; car rolls to stop; stop injecting; accelerate",
+  "elapsed_sec": 33.101852,
+  "injection_data_str": "595945450000FFFF",
+  "injection_id": "0x6e0",
+  "injection_interval": [
+   9.191851,
+   30.050109
+  ],
+  "modified": true,
+  "on_dyno": true
+ },
+ "correlated_signal_attack_2": {
+  "description": "start from driving; accelerate; start injecting through end of capture; car rolls to stop",
+  "elapsed_sec": 28.226893,
+  "injection_data_str": "595945450000FFFF",
+  "injection_id": "0x6e0",
+  "injection_interval": [
+   6.830477,
+   28.225908
+  ],
+  "modified": false,
+  "on_dyno": true
+ },
+ "correlated_signal_attack_2_masquerade": {
+  "description": "start from driving; accelerate; start injecting through end of capture; car rolls to stop",
+  "elapsed_sec": 28.226893,
+  "injection_data_str": "595945450000FFFF",
+  "injection_id": "0x6e0",
+  "injection_interval": [
+   6.830477,
+   28.225908
+  ],
+  "modified": true,
+  "on_dyno": true
+ },
+ "correlated_signal_attack_3": {
+  "description": "start from driving; accelerate; start injecting through end of capture; car rolls to near stop",
+  "elapsed_sec": 16.963905,
+  "injection_data_str": "595945450000FFFF",
+  "injection_id": "0x6e0",
+  "injection_interval": [
+   4.318482,
+   16.95706
+  ],
+  "modified": false,
+  "on_dyno": true
+ },
+ "correlated_signal_attack_3_masquerade": {
+  "description": "start from driving; accelerate; start injecting through end of capture; car rolls to near stop",
+  "elapsed_sec": 16.963905,
+  "injection_data_str": "595945450000FFFF",
+  "injection_id": "0x6e0",
+  "injection_interval": [
+   4.318482,
+   16.95706
+  ],
+  "modified": true,
+  "on_dyno": true
+ },
+ "fuzzing_attack_1": {
+  "description": "start from driving; accelerate; start injecting; vehicular histrionics ensue; stop injecting; car rolls to stop",
+  "elapsed_sec": 20.338949,
+  "injection_data_str": "FFFFFFFFFFFFFFFF",
+  "injection_id": "XXX",
+  "injection_interval": [
+   4.622975,
+   7.958234
+  ],
+  "modified": false,
+  "on_dyno": true
+ },
+ "fuzzing_attack_2": {
+  "description": "start from park; reverse; accelerate; start injecting through end of capture; vehicular histrionics ensue",
+  "elapsed_sec": 13.365329,
+  "injection_data_str": "FFFFFFFFFFFFFFFF",
+  "injection_id": "XXX",
+  "injection_interval": [
+   11.367798,
+   13.346811
+  ],
+  "modified": false,
+  "on_dyno": true
+ },
+ "fuzzing_attack_3": {
+  "description": "start from driving; accelerate; start injecting through end of capture; vehicular histrionics ensue",
+  "elapsed_sec": 5.482837,
+  "injection_data_str": "FFFFFFFFFFFFFFFF",
+  "injection_id": "XXX",
+  "injection_interval": [
+   4.824447,
+   5.470669
+  ],
+  "modified": false,
+  "on_dyno": true
+ },
+ "max_engine_coolant_temp_attack": {
+  "description": "start from drive/idle; accelerate; decelerate; accelerate; start injecting; engine temp too hot light comes on, stop injecting",
+  "elapsed_sec": 25.875548,
+  "injection_data_str": "XXXXXXXXXXFFXXXX",
+  "injection_id": "0x4e7",
+  "injection_interval": [
+   19.979078,
+   24.170183
+  ],
+  "modified": false,
+  "on_dyno": true
+ },
+ "max_engine_coolant_temp_attack_masquerade": {
+  "description": "start from drive/idle; drive; accelerate; decelerate; accelerate; start injecting; engine temp too hot light comes on, stop injecting",
+  "elapsed_sec": 25.875548,
+  "injection_data_str": "XXXXXXXXXXFFXXXX",
+  "injection_id": "0x4e7",
+  "injection_interval": [
+   19.979078,
+   24.170183
+  ],
+  "modified": true,
+  "on_dyno": true
+ },
+ "max_speedometer_attack_1": {
+  "description": "start from park; drive; accelerate; start injecting; speedometer jumps to maximum, stop injecting; decelerate; park",
+  "elapsed_sec": 88.021577,
+  "injection_data_str": "XXXXXXXXXXFFXXXX",
+  "injection_id": "0xd0",
+  "injection_interval": [
+   42.009204,
+   66.449011
+  ],
+  "modified": false,
+  "on_dyno": true
+ },
+ "max_speedometer_attack_1_masquerade": {
+  "description": "start from park; drive; accelerate; start injecting; speedometer jumps to maximum, stop injecting; decelerate; park",
+  "elapsed_sec": 88.021577,
+  "injection_data_str": "XXXXXXXXXXFFXXXX",
+  "injection_id": "0xd0",
+  "injection_interval": [
+   42.009204,
+   66.449011
+  ],
+  "modified": true,
+  "on_dyno": true
+ },
+ "max_speedometer_attack_2": {
+  "description": "start from driving; accelerate; start injecting; speedometer jumps to maximum, decelerate, stop injecting; accelerate; decelerate; park",
+  "elapsed_sec": 59.696973,
+  "injection_data_str": "XXXXXXXXXXFFXXXX",
+  "injection_id": "0xd0",
+  "injection_interval": [
+   16.009225,
+   47.408246
+  ],
+  "modified": false,
+  "on_dyno": true
+ },
+ "max_speedometer_attack_2_masquerade": {
+  "description": "start from driving; accelerate; start injecting; speedometer jumps to maximum, decelerate, stop injecting; accelerate; decelerate; park",
+  "elapsed_sec": 59.696973,
+  "injection_data_str": "XXXXXXXXXXFFXXXX",
+  "injection_id": "0xd0",
+  "injection_interval": [
+   16.009225,
+   47.408246
+  ],
+  "modified": true,
+  "on_dyno": true
+ },
+ "max_speedometer_attack_3": {
+  "description": "start from driving; start injecting; speedometer jumps to maximum,  accelerate; decelerate; coast; stop injecting; decelerate; park",
+  "elapsed_sec": 86.766667,
+  "injection_data_str": "XXXXXXXXXXFFXXXX",
+  "injection_id": "0xd0",
+  "injection_interval": [
+   9.516489,
+   70.587285
+  ],
+  "modified": false,
+  "on_dyno": true
+ },
+ "max_speedometer_attack_3_masquerade": {
+  "description": "start from driving; start injecting; speedometer jumps to maximum,  accelerate; decelerate; coast; stop injecting; decelerate; park",
+  "elapsed_sec": 86.766667,
+  "injection_data_str": "XXXXXXXXXXFFXXXX",
+  "injection_id": "0xd0",
+  "injection_interval": [
+   9.516489,
+   70.587285
+  ],
+  "modified": true,
+  "on_dyno": true
+ },
+ "reverse_light_off_attack_1": {
+  "description": "start from park; reverse; reverse lights turn on; accelerate; coast; start injecting; reverse lights turn off, stop injecting; reverse lights turn on",
+  "elapsed_sec": 28.109869,
+  "injection_data_str": "XXXX04XXXXXXXXXX",
+  "injection_id": "0xd0",
+  "injection_interval": [
+   16.627923,
+   23.347311
+  ],
+  "modified": false,
+  "on_dyno": true
+ },
+ "reverse_light_off_attack_1_masquerade": {
+  "description": "start from park; reverse; reverse lights turn on; accelerate; coast; start injecting; reverse lights turn off, stop injecting; reverse lights turn on",
+  "elapsed_sec": 28.109869,
+  "injection_data_str": "XXXX04XXXXXXXXXX",
+  "injection_id": "0xd0",
+  "injection_interval": [
+   16.627923,
+   23.347311
+  ],
+  "modified": true,
+  "on_dyno": true
+ },
+ "reverse_light_off_attack_2": {
+  "description": "start from park; reverse; reverse lights turn on; accelerate; coast; start injecting; reverse light turns off, stop injecting; reverse lights turn on",
+  "elapsed_sec": 40.665296,
+  "injection_data_str": "XXXX04XXXXXXXXXX",
+  "injection_id": "0xd0",
+  "injection_interval": [
+   13.168608,
+   36.87663
+  ],
+  "modified": false,
+  "on_dyno": true
+ },
+ "reverse_light_off_attack_2_masquerade": {
+  "description": "start from park; reverse; reverse lights turn on; accelerate; coast; start injecting; reverse lights turn off, stop injecting; reverse lights turn on",
+  "elapsed_sec": 40.665296,
+  "injection_data_str": "XXXX04XXXXXXXXXX",
+  "injection_id": "0xd0",
+  "injection_interval": [
+   13.168608,
+   36.87663
+  ],
+  "modified": true,
+  "on_dyno": true
+ },
+ "reverse_light_off_attack_3": {
+  "description": "start from park; reverse; reverse lights turn on; accelerate; coast; start injecting; reverse lights turn off, stop injecting; reverse lights turn on; decelerate; park; reverse lights turn off",
+  "elapsed_sec": 57.884882,
+  "injection_data_str": "XXXX04XXXXXXXXXX",
+  "injection_id": "0xd0",
+  "injection_interval": [
+   16.524085,
+   40.862015
+  ],
+  "modified": false,
+  "on_dyno": true
+ },
+ "reverse_light_off_attack_3_masquerade": {
+  "description": "start from park; reverse; reverse lights turn on; accelerate; coast; start injecting; reverse lights turn off, stop injecting; reverse lights turn on; decelerate; park; reverse lights turn off",
+  "elapsed_sec": 57.884882,
+  "injection_data_str": "XXXX04XXXXXXXXXX",
+  "injection_id": "0xd0",
+  "injection_interval": [
+   16.524085,
+   40.862015
+  ],
+  "modified": true,
+  "on_dyno": true
+ },
+ "reverse_light_on_attack_1": {
+  "description": "start from park; drive (reverse lights turn on fleetingly when shifting through R); drive; accelerate; start injecting; reverse lights turn on, coast; stop injecting; reverse lights turn off; decelerate; park (reverse lights turn on fleetingly when shifting through R)",
+  "elapsed_sec": 54.850207,
+  "injection_data_str": "XXXX0CXXXXXXXXXX",
+  "injection_id": "0xd0",
+  "injection_interval": [
+   18.929177,
+   38.836015
+  ],
+  "modified": false,
+  "on_dyno": true
+ },
+ "reverse_light_on_attack_1_masquerade": {
+  "description": "start from park; drive (reverse lights turn on fleetingly when shifting through R); accelerate; start injecting; reverse lights turn on, coast; stop injecting; reverse lights turn off; decelerate; park (reverse lights turn on fleetingly when shifting through R)",
+  "elapsed_sec": 54.850207,
+  "injection_data_str": "XXXX0CXXXXXXXXXX",
+  "injection_id": "0xd0",
+  "injection_interval": [
+   18.929177,
+   38.836015
+  ],
+  "modified": true,
+  "on_dyno": true
+ },
+ "reverse_light_on_attack_2": {
+  "description": "start from park; drive (reverse lights turn on fleetingly when shifting through R); accelerate; start injecting; reverse lights turn on, accelerate/decelerate/coast; stop injecting; reverse lights turn off; decelerate; park (reverse lights turn on fleetingly when shifting through R)",
+  "elapsed_sec": 72.020905,
+  "injection_data_str": "XXXX0CXXXXXXXXXX",
+  "injection_id": "0xd0",
+  "injection_interval": [
+   20.407134,
+   57.297253
+  ],
+  "modified": false,
+  "on_dyno": true
+ },
+ "reverse_light_on_attack_2_masquerade": {
+  "description": "start from park; drive (reverse lights turn on fleetingly when shifting through R); accelerate; start injecting; reverse lights turn on, accelerate/decelerate/coast; stop injecting; reverse lights turn off; decelerate; park (reverse lights turn on fleetingly when shifting through R)",
+  "elapsed_sec": 72.020905,
+  "injection_data_str": "XXXX0CXXXXXXXXXX",
+  "injection_id": "0xd0",
+  "injection_interval": [
+   20.407134,
+   57.297253
+  ],
+  "modified": true,
+  "on_dyno": true
+ },
+ "reverse_light_on_attack_3": {
+  "description": "start from park; drive (reverse lights turn on fleetingly when shifting through R); accelerate; start injecting; reverse lights turn on, coast; stop injecting; reverse lights turn off; decelerate; park (reverse lights turn on fleetingly when shifting through R)",
+  "elapsed_sec": 64.258771,
+  "injection_data_str": "XXXX0CXXXXXXXXXX",
+  "injection_id": "0xd0",
+  "injection_interval": [
+   23.070278,
+   46.580686
+  ],
+  "modified": false,
+  "on_dyno": true
+ },
+ "reverse_light_on_attack_3_masquerade": {
+  "description": "start from park; drive (reverse lights turn on fleetingly when shifting through R); accelerate; start injecting; reverse lights turn on, coast; stop injecting; reverse lights turn off; decelerate; park (reverse lights turn on fleetingly when shifting through R)",
+  "elapsed_sec": 64.258771,
+  "injection_data_str": "XXXX0CXXXXXXXXXX",
+  "injection_id": "0xd0",
+  "injection_interval": [
+   23.070278,
+   46.580686
+  ],
+  "modified": true,
+  "on_dyno": true
+ }
+}
