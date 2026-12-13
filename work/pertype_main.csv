@@ -1,0 +1,229 @@
+target,method,type,detected,events
+Impala,Ours,DoS,4,4
+Impala,Ours,double,2,2
+Impala,Ours,force-neutral,4,4
+Impala,Ours,fuzzing,2,2
+Impala,Ours,interval,3,3
+Impala,Ours,rpm,4,4
+Impala,Ours,speed,2,2
+Impala,Ours,standstill,2,4
+Impala,Ours,systematic,2,2
+Impala,Ours,triple,2,2
+Impala,"Ours, target-calibrated threshold",DoS,4,4
+Impala,"Ours, target-calibrated threshold",double,2,2
+Impala,"Ours, target-calibrated threshold",force-neutral,4,4
+Impala,"Ours, target-calibrated threshold",fuzzing,2,2
+Impala,"Ours, target-calibrated threshold",interval,3,3
+Impala,"Ours, target-calibrated threshold",rpm,4,4
+Impala,"Ours, target-calibrated threshold",speed,2,2
+Impala,"Ours, target-calibrated threshold",standstill,4,4
+Impala,"Ours, target-calibrated threshold",systematic,2,2
+Impala,"Ours, target-calibrated threshold",triple,2,2
+Impala,Isolation Forest (target normal),DoS,4,4
+Impala,Isolation Forest (target normal),double,2,2
+Impala,Isolation Forest (target normal),force-neutral,4,4
+Impala,Isolation Forest (target normal),fuzzing,2,2
+Impala,Isolation Forest (target normal),interval,3,3
+Impala,Isolation Forest (target normal),rpm,4,4
+Impala,Isolation Forest (target normal),speed,2,2
+Impala,Isolation Forest (target normal),standstill,4,4
+Impala,Isolation Forest (target normal),systematic,2,2
+Impala,Isolation Forest (target normal),triple,2,2
+Impala,Timing envelope rule,DoS,4,4
+Impala,Timing envelope rule,double,2,2
+Impala,Timing envelope rule,force-neutral,4,4
+Impala,Timing envelope rule,fuzzing,2,2
+Impala,Timing envelope rule,interval,3,3
+Impala,Timing envelope rule,rpm,4,4
+Impala,Timing envelope rule,speed,2,2
+Impala,Timing envelope rule,standstill,4,4
+Impala,Timing envelope rule,systematic,2,2
+Impala,Timing envelope rule,triple,2,2
+Silverado,Ours,DoS,4,4
+Silverado,Ours,double,4,4
+Silverado,Ours,force-neutral,4,4
+Silverado,Ours,fuzzing,6,7
+Silverado,Ours,interval,5,5
+Silverado,Ours,rpm,3,4
+Silverado,Ours,rpm-accessory,0,2
+Silverado,Ours,speed,2,2
+Silverado,Ours,speed-accessory,2,2
+Silverado,Ours,standstill,4,4
+Silverado,Ours,systematic,2,2
+Silverado,Ours,triple,4,4
+Silverado,"Ours, target-calibrated threshold",DoS,4,4
+Silverado,"Ours, target-calibrated threshold",double,4,4
+Silverado,"Ours, target-calibrated threshold",force-neutral,4,4
+Silverado,"Ours, target-calibrated threshold",fuzzing,6,7
+Silverado,"Ours, target-calibrated threshold",interval,5,5
+Silverado,"Ours, target-calibrated threshold",rpm,4,4
+Silverado,"Ours, target-calibrated threshold",rpm-accessory,2,2
+Silverado,"Ours, target-calibrated threshold",speed,2,2
+Silverado,"Ours, target-calibrated threshold",speed-accessory,2,2
+Silverado,"Ours, target-calibrated threshold",standstill,4,4
+Silverado,"Ours, target-calibrated threshold",systematic,2,2
+Silverado,"Ours, target-calibrated threshold",triple,4,4
+Silverado,Isolation Forest (target normal),DoS,4,4
+Silverado,Isolation Forest (target normal),double,4,4
+Silverado,Isolation Forest (target normal),force-neutral,4,4
+Silverado,Isolation Forest (target normal),fuzzing,7,7
+Silverado,Isolation Forest (target normal),interval,5,5
+Silverado,Isolation Forest (target normal),rpm,4,4
+Silverado,Isolation Forest (target normal),rpm-accessory,2,2
+Silverado,Isolation Forest (target normal),speed,2,2
+Silverado,Isolation Forest (target normal),speed-accessory,2,2
+Silverado,Isolation Forest (target normal),standstill,4,4
+Silverado,Isolation Forest (target normal),systematic,2,2
+Silverado,Isolation Forest (target normal),triple,4,4
+Silverado,Timing envelope rule,DoS,4,4
+Silverado,Timing envelope rule,double,4,4
+Silverado,Timing envelope rule,force-neutral,4,4
+Silverado,Timing envelope rule,fuzzing,6,7
+Silverado,Timing envelope rule,interval,5,5
+Silverado,Timing envelope rule,rpm,4,4
+Silverado,Timing envelope rule,rpm-accessory,2,2
+Silverado,Timing envelope rule,speed,2,2
+Silverado,Timing envelope rule,speed-accessory,2,2
+Silverado,Timing envelope rule,standstill,4,4
+Silverado,Timing envelope rule,systematic,2,2
+Silverado,Timing envelope rule,triple,4,4
+Traverse,Ours,DoS,4,4
+Traverse,Ours,double,4,4
+Traverse,Ours,force-neutral,3,3
+Traverse,Ours,fuzzing,4,4
+Traverse,Ours,interval,4,4
+Traverse,Ours,rpm,4,4
+Traverse,Ours,rpm-accessory,3,3
+Traverse,Ours,speed,4,4
+Traverse,Ours,speed-accessory,2,2
+Traverse,Ours,standstill,5,5
+Traverse,Ours,systematic,5,5
+Traverse,Ours,triple,4,4
+Traverse,"Ours, target-calibrated threshold",DoS,4,4
+Traverse,"Ours, target-calibrated threshold",double,4,4
+Traverse,"Ours, target-calibrated threshold",force-neutral,3,3
+Traverse,"Ours, target-calibrated threshold",fuzzing,4,4
+Traverse,"Ours, target-calibrated threshold",interval,4,4
+Traverse,"Ours, target-calibrated threshold",rpm,4,4
+Traverse,"Ours, target-calibrated threshold",rpm-accessory,3,3
+Traverse,"Ours, target-calibrated threshold",speed,4,4
+Traverse,"Ours, target-calibrated threshold",speed-accessory,2,2
+Traverse,"Ours, target-calibrated threshold",standstill,5,5
+Traverse,"Ours, target-calibrated threshold",systematic,5,5
+Traverse,"Ours, target-calibrated threshold",triple,4,4
+Traverse,Isolation Forest (target normal),DoS,4,4
+Traverse,Isolation Forest (target normal),double,4,4
+Traverse,Isolation Forest (target normal),force-neutral,3,3
+Traverse,Isolation Forest (target normal),fuzzing,4,4
+Traverse,Isolation Forest (target normal),interval,4,4
+Traverse,Isolation Forest (target normal),rpm,4,4
+Traverse,Isolation Forest (target normal),rpm-accessory,3,3
+Traverse,Isolation Forest (target normal),speed,4,4
+Traverse,Isolation Forest (target normal),speed-accessory,2,2
+Traverse,Isolation Forest (target normal),standstill,5,5
+Traverse,Isolation Forest (target normal),systematic,5,5
+Traverse,Isolation Forest (target normal),triple,4,4
+Traverse,Timing envelope rule,DoS,4,4
+Traverse,Timing envelope rule,double,4,4
+Traverse,Timing envelope rule,force-neutral,3,3
+Traverse,Timing envelope rule,fuzzing,4,4
+Traverse,Timing envelope rule,interval,4,4
+Traverse,Timing envelope rule,rpm,4,4
+Traverse,Timing envelope rule,rpm-accessory,3,3
+Traverse,Timing envelope rule,speed,4,4
+Traverse,Timing envelope rule,speed-accessory,2,2
+Traverse,Timing envelope rule,standstill,5,5
+Traverse,Timing envelope rule,systematic,5,5
+Traverse,Timing envelope rule,triple,4,4
+Forester,Ours,DoS,8,9
+Forester,Ours,double,5,5
+Forester,Ours,force-neutral,4,4
+Forester,Ours,fuzzing,6,6
+Forester,Ours,interval,4,4
+Forester,Ours,rpm,7,8
+Forester,Ours,rpm-accessory,3,4
+Forester,Ours,speed,13,13
+Forester,Ours,speed-accessory,4,4
+Forester,Ours,standstill,4,4
+Forester,Ours,systematic,4,4
+Forester,Ours,triple,5,6
+Forester,"Ours, target-calibrated threshold",DoS,9,9
+Forester,"Ours, target-calibrated threshold",double,5,5
+Forester,"Ours, target-calibrated threshold",force-neutral,4,4
+Forester,"Ours, target-calibrated threshold",fuzzing,6,6
+Forester,"Ours, target-calibrated threshold",interval,4,4
+Forester,"Ours, target-calibrated threshold",rpm,8,8
+Forester,"Ours, target-calibrated threshold",rpm-accessory,4,4
+Forester,"Ours, target-calibrated threshold",speed,13,13
+Forester,"Ours, target-calibrated threshold",speed-accessory,4,4
+Forester,"Ours, target-calibrated threshold",standstill,4,4
+Forester,"Ours, target-calibrated threshold",systematic,4,4
+Forester,"Ours, target-calibrated threshold",triple,6,6
+Forester,Isolation Forest (target normal),DoS,9,9
+Forester,Isolation Forest (target normal),double,5,5
+Forester,Isolation Forest (target normal),force-neutral,4,4
+Forester,Isolation Forest (target normal),fuzzing,6,6
+Forester,Isolation Forest (target normal),interval,4,4
+Forester,Isolation Forest (target normal),rpm,8,8
+Forester,Isolation Forest (target normal),rpm-accessory,4,4
+Forester,Isolation Forest (target normal),speed,13,13
+Forester,Isolation Forest (target normal),speed-accessory,4,4
+Forester,Isolation Forest (target normal),standstill,4,4
+Forester,Isolation Forest (target normal),systematic,4,4
+Forester,Isolation Forest (target normal),triple,6,6
+Forester,Timing envelope rule,DoS,9,9
+Forester,Timing envelope rule,double,5,5
+Forester,Timing envelope rule,force-neutral,4,4
+Forester,Timing envelope rule,fuzzing,6,6
+Forester,Timing envelope rule,interval,4,4
+Forester,Timing envelope rule,rpm,8,8
+Forester,Timing envelope rule,rpm-accessory,4,4
+Forester,Timing envelope rule,speed,13,13
+Forester,Timing envelope rule,speed-accessory,4,4
+Forester,Timing envelope rule,standstill,4,4
+Forester,Timing envelope rule,systematic,4,4
+Forester,Timing envelope rule,triple,6,6
+ROAD,Ours,correlated_signal,3,3
+ROAD,Ours,correlated_signal_masq,2,3
+ROAD,Ours,fuzzing,3,3
+ROAD,Ours,max_engine_coolant_temp,1,1
+ROAD,Ours,max_engine_coolant_temp_masq,1,1
+ROAD,Ours,max_speedometer,3,3
+ROAD,Ours,max_speedometer_masq,0,3
+ROAD,Ours,reverse_light_off,2,3
+ROAD,Ours,reverse_light_off_masq,0,3
+ROAD,Ours,reverse_light_on,3,3
+ROAD,Ours,reverse_light_on_masq,1,3
+ROAD,"Ours, target-calibrated threshold",correlated_signal,3,3
+ROAD,"Ours, target-calibrated threshold",correlated_signal_masq,3,3
+ROAD,"Ours, target-calibrated threshold",fuzzing,3,3
+ROAD,"Ours, target-calibrated threshold",max_engine_coolant_temp,1,1
+ROAD,"Ours, target-calibrated threshold",max_engine_coolant_temp_masq,1,1
+ROAD,"Ours, target-calibrated threshold",max_speedometer,3,3
+ROAD,"Ours, target-calibrated threshold",max_speedometer_masq,3,3
+ROAD,"Ours, target-calibrated threshold",reverse_light_off,3,3
+ROAD,"Ours, target-calibrated threshold",reverse_light_off_masq,3,3
+ROAD,"Ours, target-calibrated threshold",reverse_light_on,3,3
+ROAD,"Ours, target-calibrated threshold",reverse_light_on_masq,3,3
+ROAD,Isolation Forest (target normal),correlated_signal,3,3
+ROAD,Isolation Forest (target normal),correlated_signal_masq,3,3
+ROAD,Isolation Forest (target normal),fuzzing,3,3
+ROAD,Isolation Forest (target normal),max_engine_coolant_temp,1,1
+ROAD,Isolation Forest (target normal),max_engine_coolant_temp_masq,1,1
+ROAD,Isolation Forest (target normal),max_speedometer,3,3
+ROAD,Isolation Forest (target normal),max_speedometer_masq,3,3
+ROAD,Isolation Forest (target normal),reverse_light_off,3,3
+ROAD,Isolation Forest (target normal),reverse_light_off_masq,3,3
+ROAD,Isolation Forest (target normal),reverse_light_on,3,3
+ROAD,Isolation Forest (target normal),reverse_light_on_masq,3,3
+ROAD,Timing envelope rule,correlated_signal,3,3
+ROAD,Timing envelope rule,correlated_signal_masq,3,3
+ROAD,Timing envelope rule,fuzzing,3,3
+ROAD,Timing envelope rule,max_engine_coolant_temp,1,1
+ROAD,Timing envelope rule,max_engine_coolant_temp_masq,1,1
+ROAD,Timing envelope rule,max_speedometer,3,3
+ROAD,Timing envelope rule,max_speedometer_masq,3,3
+ROAD,Timing envelope rule,reverse_light_off,3,3
+ROAD,Timing envelope rule,reverse_light_off_masq,3,3
+ROAD,Timing envelope rule,reverse_light_on,3,3
+ROAD,Timing envelope rule,reverse_light_on_masq,3,3

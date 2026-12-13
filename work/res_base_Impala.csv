@@ -1,0 +1,3 @@
+target,method,auroc,auprc,events,detected,delay_med,fe,fe_per_h,fa_win,clean_h
+Impala,Window statistics (absolute),0.9448321587754218,0.8747292572089247,29,5,0.5,0,0.0,0.0,4.421111111111111
+Impala,Frame classifier (raw ID and payload),0.9998513987214632,0.9974863545625199,29,29,0.0,75,16.964061321940186,0.967454134204574,4.421111111111111
