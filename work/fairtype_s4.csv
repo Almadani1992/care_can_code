@@ -1,0 +1,286 @@
+seed,target,method,type,detected,events
+4,Impala,CARE,DoS,4,4
+4,Impala,CARE,double,2,2
+4,Impala,CARE,force-neutral,4,4
+4,Impala,CARE,fuzzing,2,2
+4,Impala,CARE,interval,3,3
+4,Impala,CARE,rpm,4,4
+4,Impala,CARE,speed,2,2
+4,Impala,CARE,standstill,3,4
+4,Impala,CARE,systematic,2,2
+4,Impala,CARE,triple,2,2
+4,Impala,"CARE, target threshold",DoS,4,4
+4,Impala,"CARE, target threshold",double,2,2
+4,Impala,"CARE, target threshold",force-neutral,4,4
+4,Impala,"CARE, target threshold",fuzzing,2,2
+4,Impala,"CARE, target threshold",interval,3,3
+4,Impala,"CARE, target threshold",rpm,4,4
+4,Impala,"CARE, target threshold",speed,2,2
+4,Impala,"CARE, target threshold",standstill,4,4
+4,Impala,"CARE, target threshold",systematic,2,2
+4,Impala,"CARE, target threshold",triple,2,2
+4,Impala,Window statistics,DoS,4,4
+4,Impala,Window statistics,double,0,2
+4,Impala,Window statistics,force-neutral,0,4
+4,Impala,Window statistics,fuzzing,0,2
+4,Impala,Window statistics,interval,0,3
+4,Impala,Window statistics,rpm,2,4
+4,Impala,Window statistics,speed,0,2
+4,Impala,Window statistics,standstill,0,4
+4,Impala,Window statistics,systematic,0,2
+4,Impala,Window statistics,triple,0,2
+4,Impala,Isolation Forest,DoS,4,4
+4,Impala,Isolation Forest,double,2,2
+4,Impala,Isolation Forest,force-neutral,4,4
+4,Impala,Isolation Forest,fuzzing,2,2
+4,Impala,Isolation Forest,interval,3,3
+4,Impala,Isolation Forest,rpm,4,4
+4,Impala,Isolation Forest,speed,2,2
+4,Impala,Isolation Forest,standstill,4,4
+4,Impala,Isolation Forest,systematic,2,2
+4,Impala,Isolation Forest,triple,2,2
+4,Impala,Timing envelope rule,DoS,4,4
+4,Impala,Timing envelope rule,double,2,2
+4,Impala,Timing envelope rule,force-neutral,4,4
+4,Impala,Timing envelope rule,fuzzing,2,2
+4,Impala,Timing envelope rule,interval,3,3
+4,Impala,Timing envelope rule,rpm,4,4
+4,Impala,Timing envelope rule,speed,2,2
+4,Impala,Timing envelope rule,standstill,4,4
+4,Impala,Timing envelope rule,systematic,2,2
+4,Impala,Timing envelope rule,triple,2,2
+4,Silverado,CARE,DoS,4,4
+4,Silverado,CARE,double,4,4
+4,Silverado,CARE,force-neutral,3,4
+4,Silverado,CARE,fuzzing,6,7
+4,Silverado,CARE,interval,5,5
+4,Silverado,CARE,rpm,3,4
+4,Silverado,CARE,rpm-accessory,0,2
+4,Silverado,CARE,speed,2,2
+4,Silverado,CARE,speed-accessory,2,2
+4,Silverado,CARE,standstill,4,4
+4,Silverado,CARE,systematic,2,2
+4,Silverado,CARE,triple,4,4
+4,Silverado,"CARE, target threshold",DoS,4,4
+4,Silverado,"CARE, target threshold",double,4,4
+4,Silverado,"CARE, target threshold",force-neutral,4,4
+4,Silverado,"CARE, target threshold",fuzzing,6,7
+4,Silverado,"CARE, target threshold",interval,5,5
+4,Silverado,"CARE, target threshold",rpm,4,4
+4,Silverado,"CARE, target threshold",rpm-accessory,2,2
+4,Silverado,"CARE, target threshold",speed,2,2
+4,Silverado,"CARE, target threshold",speed-accessory,2,2
+4,Silverado,"CARE, target threshold",standstill,4,4
+4,Silverado,"CARE, target threshold",systematic,2,2
+4,Silverado,"CARE, target threshold",triple,4,4
+4,Silverado,Window statistics,DoS,4,4
+4,Silverado,Window statistics,double,4,4
+4,Silverado,Window statistics,force-neutral,4,4
+4,Silverado,Window statistics,fuzzing,7,7
+4,Silverado,Window statistics,interval,5,5
+4,Silverado,Window statistics,rpm,4,4
+4,Silverado,Window statistics,rpm-accessory,2,2
+4,Silverado,Window statistics,speed,2,2
+4,Silverado,Window statistics,speed-accessory,2,2
+4,Silverado,Window statistics,standstill,4,4
+4,Silverado,Window statistics,systematic,2,2
+4,Silverado,Window statistics,triple,4,4
+4,Silverado,Isolation Forest,DoS,4,4
+4,Silverado,Isolation Forest,double,4,4
+4,Silverado,Isolation Forest,force-neutral,4,4
+4,Silverado,Isolation Forest,fuzzing,7,7
+4,Silverado,Isolation Forest,interval,5,5
+4,Silverado,Isolation Forest,rpm,4,4
+4,Silverado,Isolation Forest,rpm-accessory,2,2
+4,Silverado,Isolation Forest,speed,2,2
+4,Silverado,Isolation Forest,speed-accessory,2,2
+4,Silverado,Isolation Forest,standstill,4,4
+4,Silverado,Isolation Forest,systematic,2,2
+4,Silverado,Isolation Forest,triple,4,4
+4,Silverado,Timing envelope rule,DoS,4,4
+4,Silverado,Timing envelope rule,double,4,4
+4,Silverado,Timing envelope rule,force-neutral,4,4
+4,Silverado,Timing envelope rule,fuzzing,6,7
+4,Silverado,Timing envelope rule,interval,5,5
+4,Silverado,Timing envelope rule,rpm,4,4
+4,Silverado,Timing envelope rule,rpm-accessory,2,2
+4,Silverado,Timing envelope rule,speed,2,2
+4,Silverado,Timing envelope rule,speed-accessory,2,2
+4,Silverado,Timing envelope rule,standstill,4,4
+4,Silverado,Timing envelope rule,systematic,2,2
+4,Silverado,Timing envelope rule,triple,4,4
+4,Traverse,CARE,DoS,4,4
+4,Traverse,CARE,double,4,4
+4,Traverse,CARE,force-neutral,3,3
+4,Traverse,CARE,fuzzing,4,4
+4,Traverse,CARE,interval,4,4
+4,Traverse,CARE,rpm,4,4
+4,Traverse,CARE,rpm-accessory,3,3
+4,Traverse,CARE,speed,4,4
+4,Traverse,CARE,speed-accessory,1,2
+4,Traverse,CARE,standstill,5,5
+4,Traverse,CARE,systematic,5,5
+4,Traverse,CARE,triple,4,4
+4,Traverse,"CARE, target threshold",DoS,4,4
+4,Traverse,"CARE, target threshold",double,4,4
+4,Traverse,"CARE, target threshold",force-neutral,3,3
+4,Traverse,"CARE, target threshold",fuzzing,4,4
+4,Traverse,"CARE, target threshold",interval,4,4
+4,Traverse,"CARE, target threshold",rpm,4,4
+4,Traverse,"CARE, target threshold",rpm-accessory,3,3
+4,Traverse,"CARE, target threshold",speed,4,4
+4,Traverse,"CARE, target threshold",speed-accessory,2,2
+4,Traverse,"CARE, target threshold",standstill,5,5
+4,Traverse,"CARE, target threshold",systematic,5,5
+4,Traverse,"CARE, target threshold",triple,4,4
+4,Traverse,Window statistics,DoS,4,4
+4,Traverse,Window statistics,double,1,4
+4,Traverse,Window statistics,force-neutral,0,3
+4,Traverse,Window statistics,fuzzing,0,4
+4,Traverse,Window statistics,interval,0,4
+4,Traverse,Window statistics,rpm,0,4
+4,Traverse,Window statistics,rpm-accessory,0,3
+4,Traverse,Window statistics,speed,1,4
+4,Traverse,Window statistics,speed-accessory,0,2
+4,Traverse,Window statistics,standstill,0,5
+4,Traverse,Window statistics,systematic,0,5
+4,Traverse,Window statistics,triple,2,4
+4,Traverse,Isolation Forest,DoS,4,4
+4,Traverse,Isolation Forest,double,4,4
+4,Traverse,Isolation Forest,force-neutral,3,3
+4,Traverse,Isolation Forest,fuzzing,4,4
+4,Traverse,Isolation Forest,interval,4,4
+4,Traverse,Isolation Forest,rpm,4,4
+4,Traverse,Isolation Forest,rpm-accessory,3,3
+4,Traverse,Isolation Forest,speed,4,4
+4,Traverse,Isolation Forest,speed-accessory,2,2
+4,Traverse,Isolation Forest,standstill,5,5
+4,Traverse,Isolation Forest,systematic,5,5
+4,Traverse,Isolation Forest,triple,4,4
+4,Traverse,Timing envelope rule,DoS,4,4
+4,Traverse,Timing envelope rule,double,4,4
+4,Traverse,Timing envelope rule,force-neutral,3,3
+4,Traverse,Timing envelope rule,fuzzing,4,4
+4,Traverse,Timing envelope rule,interval,4,4
+4,Traverse,Timing envelope rule,rpm,4,4
+4,Traverse,Timing envelope rule,rpm-accessory,3,3
+4,Traverse,Timing envelope rule,speed,4,4
+4,Traverse,Timing envelope rule,speed-accessory,2,2
+4,Traverse,Timing envelope rule,standstill,5,5
+4,Traverse,Timing envelope rule,systematic,5,5
+4,Traverse,Timing envelope rule,triple,4,4
+4,Forester,CARE,DoS,8,9
+4,Forester,CARE,double,5,5
+4,Forester,CARE,force-neutral,4,4
+4,Forester,CARE,fuzzing,6,6
+4,Forester,CARE,interval,4,4
+4,Forester,CARE,rpm,7,8
+4,Forester,CARE,rpm-accessory,3,4
+4,Forester,CARE,speed,13,13
+4,Forester,CARE,speed-accessory,4,4
+4,Forester,CARE,standstill,4,4
+4,Forester,CARE,systematic,4,4
+4,Forester,CARE,triple,5,6
+4,Forester,"CARE, target threshold",DoS,9,9
+4,Forester,"CARE, target threshold",double,5,5
+4,Forester,"CARE, target threshold",force-neutral,4,4
+4,Forester,"CARE, target threshold",fuzzing,6,6
+4,Forester,"CARE, target threshold",interval,4,4
+4,Forester,"CARE, target threshold",rpm,8,8
+4,Forester,"CARE, target threshold",rpm-accessory,4,4
+4,Forester,"CARE, target threshold",speed,13,13
+4,Forester,"CARE, target threshold",speed-accessory,4,4
+4,Forester,"CARE, target threshold",standstill,4,4
+4,Forester,"CARE, target threshold",systematic,4,4
+4,Forester,"CARE, target threshold",triple,6,6
+4,Forester,Window statistics,DoS,0,9
+4,Forester,Window statistics,double,0,5
+4,Forester,Window statistics,force-neutral,0,4
+4,Forester,Window statistics,fuzzing,0,6
+4,Forester,Window statistics,interval,0,4
+4,Forester,Window statistics,rpm,0,8
+4,Forester,Window statistics,rpm-accessory,0,4
+4,Forester,Window statistics,speed,0,13
+4,Forester,Window statistics,speed-accessory,0,4
+4,Forester,Window statistics,standstill,0,4
+4,Forester,Window statistics,systematic,0,4
+4,Forester,Window statistics,triple,0,6
+4,Forester,Isolation Forest,DoS,9,9
+4,Forester,Isolation Forest,double,5,5
+4,Forester,Isolation Forest,force-neutral,4,4
+4,Forester,Isolation Forest,fuzzing,6,6
+4,Forester,Isolation Forest,interval,4,4
+4,Forester,Isolation Forest,rpm,8,8
+4,Forester,Isolation Forest,rpm-accessory,4,4
+4,Forester,Isolation Forest,speed,13,13
+4,Forester,Isolation Forest,speed-accessory,4,4
+4,Forester,Isolation Forest,standstill,4,4
+4,Forester,Isolation Forest,systematic,4,4
+4,Forester,Isolation Forest,triple,6,6
+4,Forester,Timing envelope rule,DoS,9,9
+4,Forester,Timing envelope rule,double,5,5
+4,Forester,Timing envelope rule,force-neutral,4,4
+4,Forester,Timing envelope rule,fuzzing,6,6
+4,Forester,Timing envelope rule,interval,4,4
+4,Forester,Timing envelope rule,rpm,8,8
+4,Forester,Timing envelope rule,rpm-accessory,4,4
+4,Forester,Timing envelope rule,speed,13,13
+4,Forester,Timing envelope rule,speed-accessory,4,4
+4,Forester,Timing envelope rule,standstill,4,4
+4,Forester,Timing envelope rule,systematic,4,4
+4,Forester,Timing envelope rule,triple,6,6
+4,ROAD,CARE,correlated_signal,3,3
+4,ROAD,CARE,correlated_signal_masq,1,3
+4,ROAD,CARE,fuzzing,3,3
+4,ROAD,CARE,max_engine_coolant_temp,1,1
+4,ROAD,CARE,max_engine_coolant_temp_masq,1,1
+4,ROAD,CARE,max_speedometer,2,3
+4,ROAD,CARE,max_speedometer_masq,0,3
+4,ROAD,CARE,reverse_light_off,2,3
+4,ROAD,CARE,reverse_light_off_masq,0,3
+4,ROAD,CARE,reverse_light_on,3,3
+4,ROAD,CARE,reverse_light_on_masq,0,3
+4,ROAD,"CARE, target threshold",correlated_signal,3,3
+4,ROAD,"CARE, target threshold",correlated_signal_masq,3,3
+4,ROAD,"CARE, target threshold",fuzzing,3,3
+4,ROAD,"CARE, target threshold",max_engine_coolant_temp,1,1
+4,ROAD,"CARE, target threshold",max_engine_coolant_temp_masq,1,1
+4,ROAD,"CARE, target threshold",max_speedometer,3,3
+4,ROAD,"CARE, target threshold",max_speedometer_masq,3,3
+4,ROAD,"CARE, target threshold",reverse_light_off,3,3
+4,ROAD,"CARE, target threshold",reverse_light_off_masq,3,3
+4,ROAD,"CARE, target threshold",reverse_light_on,3,3
+4,ROAD,"CARE, target threshold",reverse_light_on_masq,3,3
+4,ROAD,Window statistics,correlated_signal,0,3
+4,ROAD,Window statistics,correlated_signal_masq,0,3
+4,ROAD,Window statistics,fuzzing,0,3
+4,ROAD,Window statistics,max_engine_coolant_temp,0,1
+4,ROAD,Window statistics,max_engine_coolant_temp_masq,0,1
+4,ROAD,Window statistics,max_speedometer,0,3
+4,ROAD,Window statistics,max_speedometer_masq,0,3
+4,ROAD,Window statistics,reverse_light_off,0,3
+4,ROAD,Window statistics,reverse_light_off_masq,0,3
+4,ROAD,Window statistics,reverse_light_on,0,3
+4,ROAD,Window statistics,reverse_light_on_masq,0,3
+4,ROAD,Isolation Forest,correlated_signal,3,3
+4,ROAD,Isolation Forest,correlated_signal_masq,3,3
+4,ROAD,Isolation Forest,fuzzing,3,3
+4,ROAD,Isolation Forest,max_engine_coolant_temp,1,1
+4,ROAD,Isolation Forest,max_engine_coolant_temp_masq,1,1
+4,ROAD,Isolation Forest,max_speedometer,3,3
+4,ROAD,Isolation Forest,max_speedometer_masq,3,3
+4,ROAD,Isolation Forest,reverse_light_off,3,3
+4,ROAD,Isolation Forest,reverse_light_off_masq,3,3
+4,ROAD,Isolation Forest,reverse_light_on,3,3
+4,ROAD,Isolation Forest,reverse_light_on_masq,3,3
+4,ROAD,Timing envelope rule,correlated_signal,3,3
+4,ROAD,Timing envelope rule,correlated_signal_masq,3,3
+4,ROAD,Timing envelope rule,fuzzing,3,3
+4,ROAD,Timing envelope rule,max_engine_coolant_temp,1,1
+4,ROAD,Timing envelope rule,max_engine_coolant_temp_masq,1,1
+4,ROAD,Timing envelope rule,max_speedometer,3,3
+4,ROAD,Timing envelope rule,max_speedometer_masq,3,3
+4,ROAD,Timing envelope rule,reverse_light_off,3,3
+4,ROAD,Timing envelope rule,reverse_light_off_masq,3,3
+4,ROAD,Timing envelope rule,reverse_light_on,3,3
+4,ROAD,Timing envelope rule,reverse_light_on_masq,3,3
