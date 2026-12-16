@@ -39,12 +39,14 @@ Both datasets are public and are **not** redistributed here.
 | `code/models.py`, `code/evalib.py` | Classifier, cross-fitted threshold transfer, event-level metrics |
 | `code/run_main.py` | Main leave-one-vehicle-out evaluation |
 | `code/run_baselines.py` | Baselines (frame classifier, window statistics, timing rule, Isolation Forest, target-calibrated threshold) |
+| `code/run_fair.py`, `code/make_tables_fair.py` | Equal-threshold comparison (all learned detectors use the cross-fitted source threshold) over five seeds; Tables 5 and 6 |
 | `code/run_extra.py` | Unseen attack types, number of source vehicles, attribution, runtime |
 | `code/run_ablation.py`, `code/thr_variants.py`, `code/run_attrib2.py`, `code/run_budget.sh` | Ablations, threshold rules, attribution, commissioning budget |
 | `code/fig_*.py`, `code/make_tables.py`, `code/style.py` | Figures and tables of the paper |
 | `code/run_lovo.py`, `code/run_road.py` | Earlier evaluation scripts |
 | `work/res_main.csv`, `work/pertype_main.csv` | Logged main results (60-s commissioning budget) |
 | `work/res_*.csv`, `work/budget_summary.csv`, `work/thr_variants_*.csv` | Baselines, ablations, unseen types, source vehicles, attribution, budgets |
+| `work/fair_s*.csv`, `work/fairtype_s*.csv` | Logged equal-threshold results, one file per seed |
 | `work/curves.pkl`, `work/importance.npy` | Operating curves and feature importance |
 | `paper/figs/framework_src.tex` | TikZ source of the framework figure |
 
@@ -63,6 +65,8 @@ python code/run_baselines.py
 python code/run_extra.py unseen              # likewise: nsrc, attrib, runtime
 python code/run_ablation.py
 python code/make_tables.py
+for s in 0 1 2 3 4; do python code/run_fair.py $s; done   # seed 0 also fits the frame classifier (about 2 h)
+python code/make_tables_fair.py
 ```
 
 Everything runs on a two-core CPU.
